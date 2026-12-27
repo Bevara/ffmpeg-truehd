@@ -509,11 +509,12 @@ static void thddec_finalize(GF_Filter *filter)
 		gf_free(ctx->buf);
 }
 
+/* No MIME type here: a filter that has some is only given the files that come with
+ * one of them, and web servers say application/vnd.dolby.mlp or nothing. */
 static const GF_FilterCapability TrueHDDecCaps[] =
 	{
 		CAP_UINT(GF_CAPS_INPUT, GF_PROP_PID_STREAM_TYPE, GF_STREAM_FILE),
 		CAP_STRING(GF_CAPS_INPUT, GF_PROP_PID_FILE_EXT, "thd|truehd|mlp"),
-		CAP_STRING(GF_CAPS_INPUT, GF_PROP_PID_MIME, "audio/vnd.dolby.mlp"),
 		CAP_UINT(GF_CAPS_OUTPUT, GF_PROP_PID_STREAM_TYPE, GF_STREAM_AUDIO),
 		CAP_UINT(GF_CAPS_OUTPUT, GF_PROP_PID_CODECID, GF_CODECID_RAW),
 		{0},
