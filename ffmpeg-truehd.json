@@ -1,0 +1,51 @@
+{
+    "name": "ffmpeg-truehd",
+    "version": "1.0.0",
+    "description": "Dolby TrueHD and MLP decoder",
+    "filters": [
+        "truehddec"
+    ],
+    "help": "This filter decodes Dolby TrueHD and MLP, raw or from a demultiplexer, up to 7.1 channels, using a reduced FFmpeg build carrying these decoders only. The objects of Dolby Atmos are ignored: the channels they are carried in are played.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/ffmpeg-truehd",
+    "filter_source": {
+        "truehddec": "dec_truehd.c"
+    },
+    "Format": [
+        "Dolby TrueHD",
+        "MLP"
+    ],
+    "extension": {
+        "thd": "audio",
+        "truehd": "audio",
+        "mlp": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "under-review",
+        "note": "MLP (Meridian, 1999) and Dolby TrueHD (2005); Dolby licenses them and owns the trademark, and no search of the patents still in force has been made",
+        "checked": "2026-12-27"
+    }
+}
